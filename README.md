@@ -17,17 +17,19 @@ A C# .NET 8 console application that analyzes a resume using Google Gemini AI an
 - Microsoft.Extensions.Configuration for secure config management
 
 ## Project Structure
+```
 ResumeMatch/
-├── Config/          # API keys (gitignored)
-├── Models/          # Data models
+├── Config/               # API keys (gitignored)
+├── Models/               # Data models
 │   ├── ResumeAnalysis.cs
 │   ├── JobListing.cs
 │   └── JobMatch.cs
-├── Services/        # Business logic
+├── Services/             # Business logic
 │   ├── ResumeAnalyzer.cs
-│   └── JobSearchService.cs
+│   ├── JobSearchService.cs
 │   └── JobMatcher.cs
-└── Program.cs       # Entry point
+└── Program.cs            # Entry point
+```
 ## Setup
 1. Clone the repository
 2. Create `ResumeMatch/Config/AppSettings.json`:
